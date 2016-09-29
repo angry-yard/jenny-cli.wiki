@@ -19,7 +19,13 @@ utilize this functionality while the project is not connected to the database.
 To add another database, regardless of type, simply run this command again.
 
 ```bash
-jenny database --add "connection string"
+jenny database --add --user [username] --password [password] --server [server] --database [databaseName]
+```
+
+or you can use the shorthand version
+
+```bash
+jenny database -add [username] [password] [server] [databaseName]
 ```
 
 If the schema has been modified, a check can be run to ensure the database configuration is up 
@@ -42,23 +48,9 @@ Or a template can be specified
 jenny generate --template:[templateName]
 ```
 
-The system needs to know what templates to use and once a database has been configured and 
-the desired templates installed, you can create project items.  If you only pass the 
-database name, all tables will be used against all templates.  This may not be desireable 
-and may be time consuming.
+Projects can be created in the config file, which allow greater flexibility with mixing and matching
+templates and databases. This will allow easier way to run with less parameters.
 
 ```bash
-jenny generate --database:[databaseName]
-```
-
-If you know the template(s) that you want to run against the database, you can execute:
-
-```bash
-jenny generate --database:[databaseName] --templates:[templateName], [templateName]
-```
-
-If you want to run template(s) against a certain table, you can execute:
-
-```bash
-jenny generate --database:[databaseName] --tables:[tableName], [tableName] --templates:[templateName], [templateName]
+jenny generate --project [projectName]
 ```

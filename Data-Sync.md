@@ -1,5 +1,7 @@
 ﻿# Data Sync
 
+_This is conceptual and development has not begun_
+
 Syncing relies on configuration.  To create the configuration file jenny.sync.config.json:
 
 ```bash

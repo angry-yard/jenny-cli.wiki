@@ -1,6 +1,6 @@
 ﻿# Installation
 ## Global Installation
-The package should be installed globall with NPM like
+The package should be installed globally with npm
 
 ```bash
 npm install -g jenny

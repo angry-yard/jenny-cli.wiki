@@ -1,4 +1,7 @@
 ﻿# Data Management
+
+_This is conceptual and development has not begun_
+
 ## Usage
 
 You can export data from the database using a template.  Basically instead of using the metadata, used

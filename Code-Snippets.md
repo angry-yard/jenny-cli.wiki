@@ -1,5 +1,7 @@
 ﻿# Code Snippets
 
+_This is conceptual and development has not begun_
+
 Code snippets provide a way to create common project items while no being dependent on the OS or IDE.  
 For example, a snippet can create a the shell code of a controller for Angular and this will allow
 the developer to adhere to standards and conventions with minmal effort while providing an environment 

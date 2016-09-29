@@ -1,5 +1,7 @@
 ﻿# Code Templates
 
+_This is conceptual and development has not begun_
+
 Code templates are the files that are used to scaffold an application with working code.  
 The difference between templates and snippets is that templates create working code and 
 require minimal code if any whereas snippets are code shells and provide no functionality.
@@ -16,17 +18,13 @@ jenny template --search [templateName]
 To install a template, execute:
 
 ```bash
-jenny template --install [templateName]
+npm @templates/[templateName] --saveDev
 ```
 
-If the project has been newly create and the templates have not been loaded, they can be
-refreshed.  All templates that are referenced in the project will be downloaded.
+This will not only download the template, but add the developer dependency, so when another user
+initially loads the project as templates will be loaded with modules.
 
-```bash
-jenny template --init
-```
-
-## Template Packges
+## Template Packages
 
 Although templates can be packaged and always downloaded as a single file, developers may find
  it more beneficial to group templates into a package.  For example, a package could be called 
@@ -34,7 +32,7 @@ Angular.NET and there could be templates for the entire stack, from Entity Frame
 Javascript.  This concept would allow someone to download a front-end package, like Angular, a 
 data access layer package, like Entity Framework and then a Rest Api package.
 
-Determining how to make this seemless is the difficult concept.  This can be achieved by giving 
+Determining how to make this seamless is the difficult concept.  This can be achieved by giving 
 each package the ability to change just a bit.  For example, Angular might use a Rest API or a Xml 
 based API - these differences are passed as parameters during creation.  Additionally the package 
 could be specifically labeled and created for a certain technology hook.
