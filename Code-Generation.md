@@ -45,7 +45,7 @@ jenny generate
 Or a template can be specified
 
 ```bash
-jenny generate --template:[templateName]
+jenny generate --template [templateName]
 ```
 
 Projects can be created in the config file, which allow greater flexibility with mixing and matching
